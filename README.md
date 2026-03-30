@@ -105,7 +105,7 @@ npm run dev
 
 ## 👩‍💻 Author
 
-K Tejashwini
+S SANTHOSH KUMAR
 MCA Final Year | MERN Stack Developer
 
 ---
